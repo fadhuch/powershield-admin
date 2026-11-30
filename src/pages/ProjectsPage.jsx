@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import projectsData from '../../projects.json';
+import projectsData from '../data/projectsData.json';
 
 const ProjectsPage = () => {
   const [activeFilter, setActiveFilter] = useState('completed');

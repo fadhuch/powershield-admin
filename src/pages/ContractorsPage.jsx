@@ -1,13 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import projectsData from '../../projects.json';
+import projectsData from '../data/projectsData.json';
 
 const ContractorsPage = () => {
   const [contractors, setContractors] = useState([]);
   const [activeFilter, setActiveFilter] = useState('all');
 
   useEffect(() => {
-    // Extract unique contractors from projects.json
+    // Extract unique contractors from projectsData.json
     const contractorMap = new Map();
     
     projectsData.forEach(project => {
@@ -38,7 +38,7 @@ const ContractorsPage = () => {
       }
     });
 
-    // Extract unique consultants from projects.json
+    // Extract unique consultants from projectsData.json
     const consultantMap = new Map();
     
     projectsData.forEach(project => {
